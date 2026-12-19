@@ -1,0 +1,5 @@
+1. Cybersecurity: Protecting computers, networks, and data from digital threats.
+
+2. Cloud Computing: Storing and accessing data over the internet instead of only on a computer.
+
+3. Internet of Things (IoT): A network of physical devices connected to the internet that collect and share data.
