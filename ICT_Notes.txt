@@ -1,5 +1,8 @@
 1. Cybersecurity: Protecting computers, networks, and data from digital threats.
+Phishing defense and encryption: Training staff to spot fake login emails and encrypting sensitive customer data in transit and at rest.
 
 2. Cloud Computing: Storing and accessing data over the internet instead of only on a computer.
+Cloud productivity and media apps: Editing shared spreadsheets in a web browser or streaming movies on demand without downloading large files locally.
 
 3. Internet of Things (IoT): A network of physical devices connected to the internet that collect and share data.
+Wearables: Smartwatches and fitness bands that monitor heart rate, steps, and sleep and sync health data to an app.
